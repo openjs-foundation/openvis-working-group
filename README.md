@@ -1,26 +1,39 @@
 # Open Visualization Working Group
 
-The Open Visualization Working Group “OpenVis” is a forum within the OpenJS Foundation to neutrally govern comprehensive and widely adopted visualization libraries based on JavaScript and WebGL.
+The Open Visualization Working Group (OpenVis) is a forum within the [OpenJS Foundation](https://openjsf.org). It provides neutral, open governance for a group of open source visualization libraries for the web.
 
-Members of OpenVis help other developers, data scientists, and visualization specialists improve GPU-accelerated visualization software. We do this through an open governance model that encourages participation and technical contribution, and by providing a framework for long term stewardship by a variety of stakeholders. Check out [our membership page](https://github.com/openjs-foundation/openvis-collab-space/blob/main/join.md) if you're interested in becoming a member.
+Members of OpenVis help developers, data scientists and visualization specialists improve GPU-accelerated visualization software. The group uses an open governance model, and anyone can take part in its meetings and discussions.
 
-We welcome contributors and collaborators to get involved through OpenJS at any time. Learn more on [our contribution page](https://github.com/openjs-foundation/openvis-collab-space/blob/main/contribute.md). Contributors may also participate in the OpenJS Foundation’s technical governance body, the Cross Project Council, regardless of membership status.
+Website: [openvisualization.org](https://www.openvisualization.org)
 
 ## Mission Statement
 
 Openly develop transformative, high performance visualization frameworks for the web.
 
-## This Repository
-The purpose of this repository is to provide a central place for coordination and documentation around visualization practices and resources for the JavaScript community.
+## Get involved
 
-### Pages
-- [Meeting Notes](https://github.com/openjs-foundation/openvis-collab-space/tree/main/meetings)
-- [Media](https://github.com/openjs-foundation/openvis-collab-space/blob/main/media.md)
-- [Ways to Contribute](https://github.com/openjs-foundation/openvis-collab-space/blob/main/contribute.md)
-- [Membership](https://github.com/openjs-foundation/openvis-collab-space/blob/main/join.md)
-- [Best Practices](https://github.com/openjs-foundation/openvis-collab-space/blob/main/best-practices.md)
+- **Meet:** the group meets online every two weeks, on Thursday at 10:00 am Pacific time, for 30 minutes. Look for "Open Visualization Biweekly Meeting" on the [OpenJS public calendar](https://calendar.openjsf.org).
+- **Chat:** [join the OpenJS Slack workspace](https://slack-invite.openjsf.org/) and open the #open-visualization channel.
+- **Discuss:** [open an issue](https://github.com/openjs-foundation/openvis-working-group/issues) in this repository.
 
-Interested parties can also [join our #open-visualization channel](https://communityinviter.com/apps/js-foundation/join-openjs-foundation-on-slack) on Slack.
+## Pages
+
+- [Join the working group](join.md): how to take part as an individual
+- [Contribute](contribute.md): how to contribute to a project, or bring your own project
+- [Best practices](best-practices.md): guides from the projects, and how to share what you know
+- [Media](media.md): summit videos, meeting recordings and slides
+- [Meeting notes](meetings/): notes kept in this repository
+
+## Projects
+
+- [vis.gl](https://vis.gl): a suite of visualization frameworks that work together, centered on deck.gl. It includes [deck.gl](https://deck.gl), [luma.gl](https://luma.gl) and [loaders.gl](https://loaders.gl).
+- [kepler.gl](https://kepler.gl): a geospatial analysis tool for large data sets.
+- [cosmos.gl](https://cosmos.gl): a WebGL engine for drawing large graphs.
+- [Perspective](https://perspective-dev.github.io/): an interactive analytics and data visualization component for large and streaming data sets.
+- [GeoDa.AI](https://geodaai.github.io/): JavaScript libraries for spatial data analysis (GeoDaLib) and for building AI assistants (OpenAssistant).
+- [SQLRooms](https://sqlrooms.org): a React toolkit for building data analytics apps with DuckDB.
+
+The website has a [longer list of related projects](https://www.openvisualization.org/projects).
 
 ## Working Group Members
 
@@ -30,13 +43,6 @@ Interested parties can also [join our #open-visualization channel](https://commu
 * Xiaoji Chen ([@Pessimistress](https://github.com/Pessimistress))
 * Alberto Asuero ([@alasarr](https://github.com/alasarr))
 
-## In-Flight Intiatives
+## Code of Conduct
 
-TBD
-
-
-## Links & Resources
-
-* [kepler.gl](http://kepler.gl): Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.
-* [vis.gl](http://Vis.gl): Vis.gl is a suite of composable, interoperable open source geospatial visualization frameworks centered around deck.gl.
-* [deck.gl](https://deck.gl/): deck.gl is a WebGL-powered framework for visual exploratory data analysis of large datasets.
+The working group follows the [OpenJS Foundation Code of Conduct](https://code-of-conduct.openjsf.org).

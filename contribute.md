@@ -9,6 +9,7 @@ Each project has its own guide. Read it before you open a pull request.
 | Project | Contributing guide |
 | --- | --- |
 | deck.gl | [CONTRIBUTING.md](https://github.com/visgl/deck.gl/blob/master/CONTRIBUTING.md) |
+| deck.gl-community | [Contributing](https://github.com/visgl/deck.gl-community/blob/master/docs/CONTRIBUTING.md) |
 | luma.gl | [Contributing](https://luma.gl/docs/developer-guide/contributing) |
 | loaders.gl | [CONTRIBUTING.md](https://github.com/visgl/loaders.gl/blob/master/CONTRIBUTING.md) |
 | kepler.gl | [Contributing](https://github.com/keplergl/kepler.gl/tree/master/contributing) |
@@ -19,9 +20,18 @@ Each project has its own guide. Read it before you open a pull request.
 
 ## Bring your project
 
-There are two routes. If you are not sure which one fits, ask in the #open-visualization channel on [Slack](https://slack-invite.openjsf.org/) or at a [working group meeting](join.md#take-part).
+You can start small in deck.gl-community, or apply to join the OpenJS Foundation or vis.gl. If you are not sure which one fits, ask in the #open-visualization channel on [Slack](https://slack-invite.openjsf.org/) or at a [working group meeting](join.md#take-part).
+
+### Start with deck.gl-community
+
+If your idea builds on deck.gl, we encourage you to contribute it to [deck.gl-community](https://github.com/visgl/deck.gl-community), even if it is rough or incomplete. It is a vis.gl repository for modules made by the community, such as layers, widgets and React components. Early work can go in its [experimental module](https://github.com/visgl/deck.gl-community/tree/master/modules/experimental).
+
+To propose something, [open an issue](https://github.com/visgl/deck.gl-community/issues/new) there or ask in Slack. If your project has its own repository, you can suggest adding it to the list of third-party projects in the README. The [contributing guide](https://github.com/visgl/deck.gl-community/blob/master/docs/CONTRIBUTING.md) has the details.
 
 ### Before you apply
+
+These points are for the two routes below.
+
 
 - **Take part first.** Come to the [working group meetings](join.md#take-part) regularly and work with the members, so that we know each other before you apply.
 - **Speak at a summit.** We encourage you to present your project at the [Collaborator Summit](https://www.openvisualization.org/summits).

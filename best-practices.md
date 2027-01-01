@@ -30,4 +30,5 @@ This page is for developers who build visualizations for the web. It links to gu
 - **Add a link.** Open a pull request that adds a guide to this page.
 - **Present at a meeting.** Suggest a topic in the #open-visualization channel on [Slack](https://slack-invite.openjsf.org/). [Join](join.md#take-part) has the meeting times.
 - **Present at a summit.** See the [summits page](https://www.openvisualization.org/summits) for the next event.
+- **Suggest a social media post.** See [Social media](socials.md#suggest-a-post).
 - **Write a blog post.** If you have news about a project, email [marketing@openjsf.org](mailto:marketing@openjsf.org). Foundation staff can review whether it is appropriate for the [OpenJS Foundation blog](https://openjsf.org/blog).

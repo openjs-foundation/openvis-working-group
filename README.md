@@ -6,6 +6,8 @@ Members of OpenVis help developers, data scientists and visualization specialist
 
 Website: [openvisualization.org](https://www.openvisualization.org)
 
+Follow us on [LinkedIn](https://www.linkedin.com/company/openvisualization) and [X](https://x.com/openvisorg).
+
 ## Mission Statement
 
 Openly develop transformative, high performance visualization frameworks for the web.
@@ -21,6 +23,7 @@ Openly develop transformative, high performance visualization frameworks for the
 - [Join the working group](join.md): how to take part as an individual
 - [Contribute](contribute.md): how to contribute to a project, or bring your own project
 - [Best practices](best-practices.md): guides from the projects, and how to share what you know
+- [Social media](socials.md): what we post, and how to suggest a post
 - [Media](media.md): summit videos, meeting recordings and slides
 - [Meeting notes](meetings/): notes kept in this repository
 

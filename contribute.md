@@ -32,7 +32,6 @@ To propose something, [open an issue](https://github.com/visgl/deck.gl-community
 
 These points are for the two routes below.
 
-
 - **Take part first.** Come to the [working group meetings](join.md#take-part) regularly and work with the members, so that we know each other before you apply.
 - **Speak at a summit.** We encourage you to present your project at the [Collaborator Summit](https://www.openvisualization.org/summits).
 - **Bring an established project.** We look for good quality projects that people already use and that are actively maintained.

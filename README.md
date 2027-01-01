@@ -15,7 +15,7 @@ Openly develop transformative, high performance visualization frameworks for the
 ## Get involved
 
 - **Meet:** the group meets online every two weeks, on Thursday at 10:00 am Pacific time, for 30 minutes. Look for "Open Visualization Biweekly Meeting" on the [OpenJS public calendar](https://calendar.openjsf.org).
-- **Chat:** [join the OpenJS Slack workspace](https://slack-invite.openjsf.org/) and open the #open-visualization channel.
+- **Chat:** [join the OpenJS Slack workspace](https://slack-invite.openjsf.org/) and open the #open-visualization channel. For social media posts, use #openvis-social.
 - **Discuss:** [open an issue](https://github.com/openjs-foundation/openvis-working-group/issues) in this repository.
 
 ## Pages

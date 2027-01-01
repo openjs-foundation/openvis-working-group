@@ -8,7 +8,9 @@ Open Visualization is on [LinkedIn](https://www.linkedin.com/company/openvisuali
 - **Releases**, security fixes and other news from the projects
 - **Events** such as the Open Visualization summits and meetings, and talks from them
 - **Guides and tools** that help people use the projects
-- **Work by people who use the projects**, shared with their permission and with credit
+- **Work by people who use the projects**
+
+When someone has already posted their work, we prefer to repost it from their account. We write our own posts for news from the projects and the working group, and for work that hasn't been posted elsewhere.
 
 The [README](README.md#projects) lists the projects.
 
@@ -16,23 +18,24 @@ The [README](README.md#projects) lists the projects.
 
 Anyone can suggest a post. You don't need to be a member of the working group.
 
-1. [Open an issue](https://github.com/openjs-foundation/openvis-working-group/issues/new) with a title that starts with "Post idea:". If you prefer, write in the #open-visualization channel on [Slack](https://slack-invite.openjsf.org/) instead.
-2. Tell us:
+1. If you can, post your work on your own LinkedIn or X account first, so that we can repost it.
+2. Send us the link in the [#openvis-social](https://openjs-foundation.slack.com/archives/C0D1CHK43GT) channel on Slack ([join the workspace](https://slack-invite.openjsf.org/) first). You can also [open an issue](https://github.com/openjs-foundation/openvis-working-group/issues/new) with a title that starts with "Post idea:".
+3. If it hasn't been posted yet, tell us:
    - what you made or want to share, and which project it uses
    - a link to it, and to the source code if it's public
    - where the data comes from, and its license
    - who made it, and how they want to be credited
-3. Add a picture or a short video if you have one. Tell us if you didn't make it yourself.
+4. Add a picture or a short video if you have one. Tell us if you didn't make it yourself.
 
 Issues are public, and anyone can join the Slack channel, so leave out anything that isn't ready to be seen.
 
-A maintainer from one of the projects will reply. We can't post everything, and we may ask you for changes or more details. If you have already posted it on your own account, send us the link. We may share your post instead of writing a new one.
+A maintainer from one of the projects will reply. We can't share everything, and we may ask you for more details.
 
 If the post is tied to a date, such as a release or an event, tell us the date and write at least three business days before.
 
-## What we share from other accounts
+## What we repost
 
-We share posts about the projects, their events, and work made with them. We don't share:
+We repost news from the projects, posts about our events, and work made with the projects. We don't repost:
 
 - ads, sponsored posts, or posts that mainly sell a product or service
 - posts that aren't about the projects
@@ -40,7 +43,9 @@ We share posts about the projects, their events, and work made with them. We don
 
 Work made at a company is welcome. The same rules apply to every company, including those that support the projects.
 
-## How a post is made
+## How we write a post
+
+These steps are for posts we write ourselves.
 
 1. **Draft.** A maintainer writes the text for each social site and adds the film or picture.
 2. **Review.** Maintainers look at the film or picture and read the text. They approve it or ask for changes. At least one person other than the author approves each post.
@@ -50,16 +55,16 @@ If the post shows your work, we ask you to check it before we post it.
 
 ## What we check
 
-- The post says what the picture or video shows, and names the project used to make it.
+- The text tells people what they are looking at and which project made it. For example: "One day of flights over Europe, drawn with deck.gl."
 - People and data sources are credited, and we have permission to use the pictures, video and music.
 - A claim such as "faster" comes with a number and its source.
 - The text is respectful, and someone new to the projects can follow it.
-- Pictures have alt text, and speech in a video has captions.
+- Pictures have alt text. Videos with speech have captions, and the automatic captions from each site are fine.
 - The post ends with the name and project of the person who wrote it.
 
 ## For maintainers
 
-Maintainers of any Open Visualization project can write and review posts. We do this on the [Socials Board](https://openvis-board.netlify.app), a private site. To get access, ask in the #open-visualization channel on [Slack](https://slack-invite.openjsf.org/) and say which project you maintain. You'll get an invitation by email. The board has a guide that opens when you first sign in.
+Maintainers of any Open Visualization project can write and review posts. We do this on the [Socials Board](https://openvis-board.netlify.app). To get access, ask in the [#openvis-social](https://openjs-foundation.slack.com/archives/C0D1CHK43GT) channel on Slack and say which project you maintain. You'll get an invitation by email. The board has a guide that opens when you first sign in.
 
 We plan to give the OpenJS Foundation admin access to each account, so that it can help if a maintainer is away, an account is locked or there is urgent security news.
 

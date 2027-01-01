@@ -25,4 +25,5 @@ To attend a meeting, see [Join](join.md#take-part).
 ## More
 
 - [Open Visualization blog](https://www.openvisualization.org/blog)
+- [Open Visualization on YouTube](https://www.youtube.com/@OpenVis)
 - [OpenJS Foundation on YouTube](https://www.youtube.com/@OpenJSFoundation)

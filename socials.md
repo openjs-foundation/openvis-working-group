@@ -1,6 +1,6 @@
 # Open Visualization on social media
 
-Open Visualization is on [LinkedIn](https://www.linkedin.com/company/openvisualization) and [X](https://x.com/openvisorg). This page explains what we post there, how to suggest a post, and how a post is reviewed.
+Open Visualization is on [LinkedIn](https://www.linkedin.com/company/openvisualization), [X](https://x.com/openvisorg) and [YouTube](https://www.youtube.com/@OpenVis). This page explains what we post there, how to suggest a post, and how a post is reviewed.
 
 ## What we post
 

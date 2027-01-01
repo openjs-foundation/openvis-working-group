@@ -6,7 +6,7 @@ Members of OpenVis help developers, data scientists and visualization specialist
 
 Website: [openvisualization.org](https://www.openvisualization.org)
 
-Follow us on [LinkedIn](https://www.linkedin.com/company/openvisualization) and [X](https://x.com/openvisorg).
+Follow us on [LinkedIn](https://www.linkedin.com/company/openvisualization), [X](https://x.com/openvisorg) and [YouTube](https://www.youtube.com/@OpenVis).
 
 ## Mission Statement
 

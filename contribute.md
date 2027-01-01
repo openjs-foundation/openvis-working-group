@@ -24,8 +24,8 @@ There are two routes. If you are not sure which one fits, ask in the #open-visua
 ### Before you apply
 
 - **Take part first.** Come to the [working group meetings](join.md#take-part) regularly and work with the members, so that we know each other before you apply.
-- **Speak at a summit.** If you are serious about joining, we encourage you to present your project at the [Collaborator Summit](https://www.openvisualization.org/summits).
-- **Show that the project is ready.** We look for mature, good quality projects that people already use and that are actively maintained.
+- **Speak at a summit.** We encourage you to present your project at the [Collaborator Summit](https://www.openvisualization.org/summits).
+- **Bring an established project.** We look for good quality projects that people already use and that are actively maintained.
 
 ### Route 1: apply as a new OpenJS Foundation project
 

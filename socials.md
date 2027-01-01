@@ -18,18 +18,34 @@ The [README](README.md#projects) lists the projects.
 
 Anyone can suggest a post. You don't need to be a member of the working group.
 
-1. If you can, post your work on your own LinkedIn or X account first, so that we can repost it.
-2. Send us the link in the [#openvis-social](https://openjs-foundation.slack.com/archives/C0D1CHK43GT) channel on Slack ([join the workspace](https://slack-invite.openjsf.org/) first). You can also [open an issue](https://github.com/openjs-foundation/openvis-working-group/issues/new) with a title that starts with "Post idea:".
-3. If it hasn't been posted yet, tell us:
-   - what you made or want to share, and which project it uses
-   - a link to it, and to the source code if it's public
-   - where the data comes from, and its license
-   - who made it, and how they want to be credited
-4. Add a picture or a short video if you have one. Tell us if you didn't make it yourself.
+Send it to us in the [#openvis-social](https://openjs-foundation.slack.com/archives/C0D1CHK43GT) channel on Slack ([join the workspace](https://slack-invite.openjsf.org/) first). You can also [open an issue](https://github.com/openjs-foundation/openvis-working-group/issues/new) with a title that starts with "Post idea:". Both are public, so leave out anything that isn't ready to be seen.
 
-Issues are public, and anyone can join the Slack channel, so leave out anything that isn't ready to be seen.
+A maintainer from one of the projects will reply. We can't share everything.
 
-A maintainer from one of the projects will reply. We can't share everything, and we may ask you for more details.
+### Ask us to repost your work
+
+If you'd like us to repost something from your account, ask us before you post it:
+
+1. Send us a draft of the text, with the picture or video.
+2. Give us time to review it. We may ask for changes.
+3. Post it on your account, then send us the link.
+
+If you post before talking to us, you can still send us the link, but we can't promise to repost it quickly.
+
+We may also repost public posts about the projects without contacting the author first.
+
+### Suggest a post for us to write
+
+If the work won't be posted from another account, tell us:
+
+- what you made or want to share, and which project it uses
+- a link to it, and to the source code if it's public
+- where the data comes from, and its license
+- who made it, and how they want to be credited
+
+Add a picture or a short video if you have one. Tell us if you didn't make it yourself.
+
+### Posts with a date
 
 If the post is tied to a date, such as a release or an event, tell us the date and write at least three business days before.
 

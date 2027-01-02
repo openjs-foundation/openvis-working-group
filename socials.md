@@ -76,7 +76,7 @@ If the post shows your work, we ask you to check it before we post it.
 - A claim such as "faster" comes with a number and its source.
 - The text is respectful, and someone new to the projects can follow it.
 - Pictures have alt text. Videos with speech have captions, and the automatic captions from each site are fine.
-- The post ends with the name and project of the person who wrote it.
+- The post comes from the group, so it isn't signed by the person who wrote it. If it shows someone's work, it credits them. Where the site allows it, we can also invite them as a collaborator on the post.
 
 ## For maintainers
 
